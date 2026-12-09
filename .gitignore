@@ -1,0 +1,4 @@
+# Local preview and generated artifacts
+work/
+outputs/
+__pycache__/
